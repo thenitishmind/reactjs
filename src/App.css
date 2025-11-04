@@ -1,0 +1,13 @@
+.app {
+  padding: 20px;
+}
+
+.example-title {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
